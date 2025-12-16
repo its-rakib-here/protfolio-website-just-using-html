@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="shortcut icon" href="./coding.png" type="image/x-icon" />
+   <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+  
+     header{
+           background-color: black;
+           color: white;
+           padding: 1rem 0;
+     }
+     header nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+     }
+     header nav ul li{ 
+      margin: 0 15px;
+      
+     }
+
+      header nav ul li a{
+        text-decoration: none;
+        color: white;
+      }
+     
+   </style>
+
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contacts">Contacts</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Home section -->
+    <section id="home">
+      <h2>Welcome to my portfolio</h2>
+      <img
+        src="https://media.istockphoto.com/id/2150988877/photo/professional-man-working-on-laptop-in-modern-office.jpg"
+        width="500"
+        height="350"
+        alt="Man working on laptop in modern office"
+      />
+    </section>
+
+    <!-- About section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am passionate about web development.</p>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <table>
+        <tr>
+          <th>Project</th>
+          <th>Description</th>
+          <th>Link</th>
+        </tr>
+        <tr>
+          <td>Project 1</td>
+          <td>Lorem ipsum dolor sit amet.</td>
+          <td><a href="#" target="_blank">View</a></td>
+        </tr>
+        <tr>
+          <td>Project 2</td>
+          <td>Lorem ipsum dolor sit amet.</td>
+          <td><a href="#" target="_blank">View</a></td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contacts">
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <input type="submit" value="Send Message" />
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; All rights reserved</p>
+      <p>
+        Contact me via
+        <a href="#" target="_blank">LinkedIn</a> |
+        <a href="#" target="_blank">GitHub</a>
+      </p>
+    </footer>
+  </body>
+</html>
